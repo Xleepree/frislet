@@ -26,7 +26,7 @@ let thumbnailLocations = [
     content[0].front,
     content[2].front
 ];
-thumbnailLocations.forEach(item, index) => {
+thumbnailLocations.forEach(item, index), () => {
     return console.log(`
         Content: ${item.content}\n
         Thumbnail path: (.frislet root)images/${index + 1}.png
